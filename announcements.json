@@ -1,6 +1,10 @@
 {
-  "version": "1.0.26",
+  "version": "1.0.27",
   "items": [
+    {
+      "id": "patch-1-0-27",
+      "html": "<strong>v1.0.27 — December 7, 2026</strong><br><br>• <strong>Project settings</strong> — Site-specific choices now save as per-site differences and remain visible in Project settings after reloading the Designer.<br>• <strong>Time Tracker Activity</strong> — The oldest daily records are pruned before Chrome Sync storage reaches its limits, keeping a 10% capacity margin.<br>• <strong>CMS Sort button</strong> — Sort and Filter now sit on the same row with the same spacing as the other collection controls."
+    },
     {
       "id": "patch-1-0-26",
       "html": "<strong>v1.0.26 — October 11, 2026</strong><br><br>• <strong>More Spacing Presets (Free)</strong> — Add extra values to Webflow’s margin and padding menus for PX, REM, %, CH, VW, VH, SVW, SVH, and EM. Click the + button to edit, add, remove, or drag your own preset buttons in a Webflow-style preview. Each unit’s setup is saved across your projects, and the editor opens focused on the unit you were using.<br>• <strong>Cleaner Site Settings (Free)</strong> — Hide the Google Fonts and Adobe Fonts sections in Fonts, and hide Custom SSL certificates or Private Staging in Publishing. Each option is enabled by default under Workspace → Hide and affects only the Webflow dashboard interface; existing fonts, certificates, and publishing settings are left intact.<br>• <strong>Optimize Assets — Update (Premium)</strong> — The existing image editor is now accessible from the floating Image settings panel and the right sidebar in the Designer. Its Optimize Image button sits between Replace Image and Add original dimensions; on the Free plan, it remains visible and opens the Premium feature preview. Several image editor bugs have also been fixed.<br>• <strong>Resizable Designer Panels — Update (Premium)</strong> — Double-click the blue resize line to restore the default width of Style selectors, Pages, Components, Assets, or the right sidebar. The saved width for that panel is cleared, so the default is kept when you reopen the Designer."
